@@ -1,0 +1,10 @@
+{
+  "name": "Chuva no Pedal",
+  "short_name": "Chuva no Pedal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071c31",
+  "theme_color": "#0b2745",
+  "lang": "pt-BR",
+  "icons": []
+}
